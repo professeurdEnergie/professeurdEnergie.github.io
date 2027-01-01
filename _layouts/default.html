@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="light dark">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}Matthew Yang</title>
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <aside class="sidebar">
+      <a class="name" href="/">Matthew Yang</a>
+      <p class="tagline">Software Engineering, University of Waterloo · Cellist</p>
+      <nav>
+        <a href="/"{% if page.url == "/" %} class="on" aria-current="page"{% endif %}>Home</a>
+        <a href="/projects.html"{% if page.url contains "/projects" %} class="on" aria-current="page"{% endif %}>Projects</a>
+        <a href="/music.html"{% if page.url contains "/music" %} class="on" aria-current="page"{% endif %}>Music</a>
+        <a href="/writings.html"{% if page.url contains "/writings" %} class="on" aria-current="page"{% endif %}>Writings</a>
+        <a href="/about.html"{% if page.url contains "/about" %} class="on" aria-current="page"{% endif %}>About</a>
+      </nav>
+      <div class="contact">
+        <a href="/resume.pdf">Resume (PDF)</a>
+        <a href="mailto:m375yang@uwaterloo.ca">m375yang@uwaterloo.ca</a>
+        <a href="https://www.linkedin.com/in/myang08">LinkedIn</a>
+        <a href="https://github.com/professeurdEnergie">GitHub</a>
+      </div>
+    </aside>
+    <main>
+{{ content }}
+    </main>
+  </div>
+</body>
+</html>
